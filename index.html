@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Khelo BD App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+        header {
+            padding: 50px 0;
+            animation: fadeInDown 1s ease-out;
+        }
+        h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .subtitle {
+            font-size: 1.2em;
+            margin: 10px 0 30px;
+            opacity: 0.9;
+        }
+        .hero {
+            padding: 50px 0;
+            animation: fadeInUp 1.5s ease-out;
+        }
+        .description {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+        .download-btn {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+            animation: bounce 2s infinite;
+        }
+        .download-btn:hover {
+            background: #ff5252;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+        }
+        .features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 50px 0;
+            animation: fadeIn 2s ease-out;
+        }
+        .feature {
+            flex: 1;
+            min-width: 250px;
+            margin: 20px;
+            padding: 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            animation: slideInLeft 1s ease-out;
+        }
+        .feature:nth-child(2) {
+            animation: slideInUp 1s ease-out;
+        }
+        .feature:nth-child(3) {
+            animation: slideInRight 1s ease-out;
+        }
+        footer {
+            padding: 20px 0;
+            background: rgba(0,0,0,0.2);
+            animation: fadeIn 2.5s ease-out;
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-100px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes slideInUp {
+            from { opacity: 0; transform: translateY(100px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(100px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            .features { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Khelo BD</h1>
+            <p class="subtitle">Your Ultimate Gaming Experience on Android</p>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="container">
+            <p class="description">
+                Dive into the world of Khelo BD, the exciting Android app packed with thrilling games, challenges, and endless fun. 
+                Download now and start playing instantly!
+            </p>
+            <a href="https://www.mediafire.com/file/k43gvhmzu0sm8i7/base.apk/file?dkey=65dib4vpiad&r=288" class="download-btn" target="_blank">
+                Download APK Now
+            </a>
+        </div>
+    </section>
+    
+    <section class="features">
+        <div class="container">
+            <div class="feature">
+                <h3>Exciting Games</h3>
+                <p>Enjoy a variety of games designed for all ages and skill levels.</p>
+            </div>
+            <div class="feature">
+                <h3>Easy to Install</h3>
+                <p>Simple APK download and installation process. No complicated steps!</p>
+            </div>
+            <div class="feature">
+                <h3>Free to Play</h3>
+                <p>Access all features without any hidden costs. Play for free!</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Khelo BD. All rights reserved. Download at your own risk.</p>
+        </div>
+    </footer>
+</body>
+</html>
